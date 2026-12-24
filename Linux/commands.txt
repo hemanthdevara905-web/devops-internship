@@ -1,0 +1,10 @@
+LINUX BASIC COMMANDS
+
+1. pwd - Shows current directory
+2. ls - Lists files and folders
+3. mkdir - Creates a directory
+4. cd - Changes directory
+5. touch - Creates a file
+6. cat - Displays file content
+7. whoami - Shows current username
+8. date - Displays date and time
