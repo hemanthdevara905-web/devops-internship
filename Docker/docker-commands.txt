@@ -1,0 +1,12 @@
+DOCKER BASIC COMMANDS
+
+1. docker --version - Checks Docker version
+2. docker pull nginx - Downloads Nginx image
+3. docker images - Lists Docker images
+4. docker ps - Lists running containers
+5. docker ps -a - Lists all containers
+6. docker run hello-world - Runs test container
+7. docker stop - Stops a container
+8. docker start - Starts a container
+9. docker rm - Removes a container
+10. docker rmi - Removes an image
